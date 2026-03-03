@@ -1,0 +1,12 @@
+cookies.json
+credentials.json
+config/config.json
+.DS_Store
+__pycache__/
+*.pyc
+.env
+data/mock_portfolio.json
+data/trade_history.json
+logs/
+backtest_results/
+*.log

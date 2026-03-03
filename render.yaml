@@ -1,0 +1,20 @@
+services:
+  - type: worker
+    name: tradebot-live-monitor
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python render_web.py
+    plan: free
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: SCAN_INTERVAL
+        value: 5
+      - key: GOOGLE_DRIVE_CREDENTIALS
+        sync: false
+      - key: GOOGLE_DRIVE_FOLDER_ID
+        sync: false
+      - key: PYTHONUNBUFFERED
+        value: "1"

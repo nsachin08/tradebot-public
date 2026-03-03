@@ -1,0 +1,30 @@
+httpx~=0.23.3
+pytest~=7.0.1
+websocket-client~=1.5.0
+rel~=0.4.8
+mocker~=1.1.1
+pytest-mock~=3.10.0
+black
+isort
+flake8
+pre-commit
+selenium
+yfinance
+matplotlib
+uvicorn
+fastapi
+aiohttp
+tweepy~=4.14.0
+numpy
+pandas
+ta
+scipy
+# Performance
+cachetools
+orjson
+# Live Monitor
+pytz
+python-dotenv
+# Google Drive persistence
+google-api-python-client
+google-auth

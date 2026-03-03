@@ -1,0 +1,30 @@
+[Unit]
+Description=TradeBot Live Market Monitor
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/tradebot
+ExecStart=/home/ubuntu/tradebot/venv/bin/python live_monitor.py
+
+# Environment variables — edit these!
+Environment=TELEGRAM_BOT_TOKEN=your_bot_token_here
+Environment=TELEGRAM_CHAT_ID=your_chat_id_here
+Environment=SCAN_INTERVAL=5
+
+# Restart policy
+Restart=always
+RestartSec=30
+
+# Logging
+StandardOutput=append:/home/ubuntu/tradebot/logs/live_monitor.log
+StandardError=append:/home/ubuntu/tradebot/logs/live_monitor_error.log
+
+# Resource limits (Oracle free tier is limited)
+MemoryMax=512M
+CPUQuota=80%
+
+[Install]
+WantedBy=multi-user.target

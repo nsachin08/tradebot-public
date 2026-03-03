@@ -1,0 +1,29 @@
+replicaCount: 1
+
+image:
+  repository:  ghcr.io/chaossamurai/tradebot/tradebotv1.0
+  tag: latest
+  pullPolicy: Always
+
+service:
+  type: NodePort  
+  port: 8001
+  targetPort: 8000
+  nodePort: 30001  
+
+resources:
+  requests:
+    cpu: "500m"  # 0.5 CPU
+    memory: "512Mi"  # 512MB memory
+  limits:
+    cpu: "1"  # 1 CPU
+    memory: "1Gi"  # 1GB memory
+
+ingress:
+  enabled: false  # Set this to true if you want to enable ingress
+  hosts:
+    - host: tradebot.local
+      paths:
+        - /
+  tls: false
+

@@ -1,0 +1,191 @@
+
+<html>
+<head>
+<style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; color: #333; margin: 0; padding: 20px; background: #eee; }
+    .email-container { max-width: 720px; margin: 0 auto; background: white; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); overflow: hidden; }
+    .inner { padding: 20px; }
+    .header { background: linear-gradient(135deg, #1a237e, #0d47a1); color: white; padding: 20px; margin-bottom: 20px; }
+    .header h1 { margin: 0; font-size: 24px; }
+    .header p { margin: 5px 0 0 0; opacity: 0.9; }
+    .summary { display: flex; gap: 15px; margin-bottom: 20px; }
+    .summary-card { background: #f5f5f5; padding: 15px; border-radius: 8px; flex: 1; text-align: center; }
+    .summary-card .number { font-size: 28px; font-weight: bold; }
+    .buy-color { color: #2e7d32; }
+    .sell-color { color: #c62828; }
+    .strategy-section { margin-bottom: 20px; border: 1px solid #e0e0e0; border-radius: 8px; overflow: hidden; }
+    .strategy-header { background: #f5f5f5; padding: 12px 16px; font-weight: bold; font-size: 16px; border-bottom: 1px solid #e0e0e0; }
+    .signal-item { padding: 12px 16px; border-bottom: 1px solid #f0f0f0; }
+    .signal-item:last-child { border-bottom: none; }
+    .signal-buy { border-left: 4px solid #2e7d32; }
+    .signal-sell { border-left: 4px solid #c62828; }
+    .recommendation { color: #555; font-size: 14px; margin-top: 6px; line-height: 1.4; }
+    .stock-name { font-weight: bold; font-size: 15px; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; color: white; margin-left: 6px; }
+    .badge-buy { background: #2e7d32; }
+    .badge-sell { background: #c62828; }
+    .badge-strong { background: #e65100; }
+    .no-signals { padding: 16px; color: #888; font-style: italic; }
+    .footer { margin-top: 20px; padding: 15px; background: #f5f5f5; border-radius: 8px; font-size: 13px; color: #777; }
+    .disclaimer { font-size: 11px; color: #999; margin-top: 15px; padding: 0 4px; }
+</style>
+</head>
+<body>
+
+<div class="email-container">
+
+<div class="header">
+    <h1>📊 TradeBot Daily Signal Report</h1>
+    <p>Date: 2026-03-02 | Stocks Scanned: 200 | Strategies: 4</p>
+</div>
+
+<div class="inner">
+
+<div class="summary">
+    <div class="summary-card">
+        <div class="number">11</div>
+        <div>Total Signals</div>
+    </div>
+    <div class="summary-card">
+        <div class="number buy-color">8</div>
+        <div>Buy Signals</div>
+    </div>
+    <div class="summary-card">
+        <div class="number sell-color">3</div>
+        <div>Sell Signals</div>
+    </div>
+</div>
+
+<!-- ===== Strategy 1: Bollinger Bands ===== -->
+<div class="strategy-section">
+    <div class="strategy-header">Bollinger Bands + Volume Oscillator (3 signals)</div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">RELIANCE.NS</span>
+        <span class="badge badge-buy">BUY</span>
+        <div class="recommendation">BUY RELIANCE.NS at ~INR 2,487.35 — Bollinger Band bounce with strong volume. Set stop-loss 4% below entry. Target 8-10% upside.</div>
+    </div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">TATAMOTORS.NS</span>
+        <span class="badge badge-buy">BUY</span>
+        <div class="recommendation">BUY TATAMOTORS.NS at ~INR 762.10 — Bollinger Band bounce with strong volume. Set stop-loss 4% below entry. Target 8-10% upside.</div>
+    </div>
+
+    <div class="signal-item signal-sell">
+        <span class="stock-name">WIPRO.NS</span>
+        <span class="badge badge-sell">SELL</span>
+        <div class="recommendation">SELL WIPRO.NS at ~INR 481.50 — Price touched upper Bollinger Band with declining volume. Consider booking profits or tightening stop-loss.</div>
+    </div>
+</div>
+
+<!-- ===== Strategy 2: GainX ===== -->
+<div class="strategy-section">
+    <div class="strategy-header">GainX Momentum (2 signals)</div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">TATAPOWER.NS</span>
+        <span class="badge badge-buy">BUY</span>
+        <div class="recommendation">BUY TATAPOWER.NS at ~INR 418.90 — GainX momentum signal detected. Three consecutive green candles with 15%+ gain. Consider partial booking at 10% profit.</div>
+    </div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">ADANIENT.NS</span>
+        <span class="badge badge-buy">BUY</span>
+        <div class="recommendation">BUY ADANIENT.NS at ~INR 2,845.60 — GainX momentum signal detected. Three consecutive green candles with 15%+ gain. Consider partial booking at 10% profit.</div>
+    </div>
+</div>
+
+<!-- ===== Strategy 3: RSI + MACD ===== -->
+<div class="strategy-section">
+    <div class="strategy-header">RSI + MACD Confluence (3 signals)</div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">RELIANCE.NS</span>
+        <span class="badge badge-buy">BUY</span>
+        <div class="recommendation">BUY RELIANCE.NS at ~INR 2,487.35 — RSI+MACD confluence bullish signal. RSI recovering from oversold + MACD crossover. Strong entry point with 5% trailing stop.</div>
+    </div>
+
+    <div class="signal-item signal-sell">
+        <span class="stock-name">HDFCBANK.NS</span>
+        <span class="badge badge-sell">SELL</span>
+        <div class="recommendation">SELL HDFCBANK.NS at ~INR 1,678.40 — RSI+MACD bearish crossover. Momentum weakening. Consider booking profits.</div>
+    </div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">INFY.NS</span>
+        <span class="badge badge-buy">BUY</span>
+        <div class="recommendation">BUY INFY.NS at ~INR 1,542.75 — RSI+MACD confluence bullish signal. RSI recovering from oversold + MACD crossover. Strong entry point with 5% trailing stop.</div>
+    </div>
+</div>
+
+<!-- ===== Strategy 4: SuperTrend ===== -->
+<div class="strategy-section">
+    <div class="strategy-header">SuperTrend (3 signals)</div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">RELIANCE.NS</span>
+        <span class="badge badge-buy">BUY</span>
+        <div class="recommendation">BUY RELIANCE.NS at ~INR 2,487.35 — SuperTrend turned bullish (green). Trend reversal confirmed. Ride the trend with SuperTrend as stop-loss.</div>
+    </div>
+
+    <div class="signal-item signal-sell">
+        <span class="stock-name">SBIN.NS</span>
+        <span class="badge badge-sell">SELL</span>
+        <div class="recommendation">SELL SBIN.NS at ~INR 789.20 — SuperTrend turned bearish (red). Exit position to protect capital.</div>
+    </div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">TATAMOTORS.NS</span>
+        <span class="badge badge-buy">BUY</span>
+        <div class="recommendation">BUY TATAMOTORS.NS at ~INR 762.10 — SuperTrend turned bullish (green). Trend reversal confirmed. Ride the trend with SuperTrend as stop-loss.</div>
+    </div>
+</div>
+
+<!-- ===== Multi-Strategy Confluence ===== -->
+<div class="strategy-section">
+    <div class="strategy-header" style="background: #fff3e0; color: #e65100;">
+        ⚡ MULTI-STRATEGY CONFLUENCE (High Confidence Signals)
+    </div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">RELIANCE.NS</span>
+        <span class="badge badge-strong">STRONG BUY</span>
+        <div class="recommendation">
+            Multiple strategies agree on this stock (3 strategies: Bollinger Bands + Volume Oscillator, RSI + MACD Confluence, SuperTrend).
+            This increases conviction. Consider allocating a slightly larger position with
+            appropriate stop-loss.
+        </div>
+    </div>
+
+    <div class="signal-item signal-buy">
+        <span class="stock-name">TATAMOTORS.NS</span>
+        <span class="badge badge-strong">STRONG BUY</span>
+        <div class="recommendation">
+            Multiple strategies agree on this stock (2 strategies: Bollinger Bands + Volume Oscillator, SuperTrend).
+            This increases conviction. Consider allocating a slightly larger position with
+            appropriate stop-loss.
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <strong>🛡️ Risk Management Reminders:</strong><br>
+    - Always use stop-loss orders (recommended: 4% for positional, 1-2% for intraday)<br>
+    - Never risk more than 2% of total capital on a single trade<br>
+    - Use trailing stops to lock in profits on winning trades<br>
+    - Verify signals with your own analysis before placing orders
+</div>
+
+<div class="disclaimer">
+    <strong>Disclaimer:</strong> This is auto-generated by TradeBot for informational purposes only.
+    This does NOT constitute financial advice. Always do your own research (DYOR) before making
+    investment decisions. Past performance does not guarantee future results. Trading involves
+    significant risk of loss. The authors are not SEBI-registered advisors.
+</div>
+
+</div><!-- .inner -->
+</div><!-- .email-container -->
+
+</body>
+</html>

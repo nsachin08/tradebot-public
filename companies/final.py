@@ -1,0 +1,5 @@
+﻿companies = [
+    "RELIANCE.NS",
+    "TCS.NS",
+    "INFY.NS",
+]

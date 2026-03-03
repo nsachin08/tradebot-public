@@ -1,0 +1,12 @@
+{
+    "phone_number": "User Phone Number",  
+    "password": "App Password, not user password",
+    "email": "Gmail ID",
+    "email_password": "GMAIL App password",
+    "api_key": "Paytm API Key",
+    "api_secret": "PAYTM Secret Key",
+    "sender": "OTP Sender mail",
+    "subject": "OTP Subject",
+    "chrome_driver_path": "path of chrome Driver",
+    "cookies_file": "path of stored Cookies" 
+}

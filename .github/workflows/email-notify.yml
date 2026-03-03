@@ -1,0 +1,33 @@
+name: Send Email at 3:00 PM IST
+
+on:
+  schedule:
+    - cron: '30 9 * * *'  # Runs at 9:30 AM UTC (which is 3:00 PM IST)
+  workflow_dispatch:  # Optional: Allows for manual triggering of the workflow
+
+jobs:
+  send_email:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3 
+
+      - name: Set up Python
+        uses: actions/setup-python@v3  # Latest version of setup-python
+        with:
+          python-version: '3.x'
+
+      - name: Install required Python packages
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Send Email
+        env:
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          RECEIVER_EMAILS: ${{ secrets.RECEIVER_EMAILS }}
+        run: |
+          python email_notify.py
+          echo "Email sent successfully!"  # Optional: Success message for logging
